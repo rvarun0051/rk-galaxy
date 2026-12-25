@@ -151,13 +151,15 @@ input[type=range]{padding:0;border:0;background:none;accent-color:#d11a69}
 <style>
 #hall .g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 40px;margin:26px 0 0;padding:0;list-style:none}
 #hall li{border-top:2px solid var(--line);padding:14px 0 18px}#hall li span{display:block;color:var(--soft)}
-.ph{display:grid;grid-template-columns:1.5fr 1fr 1fr;grid-template-rows:190px 190px;gap:10px;margin-top:20px}
-.ph div{background:var(--rani);color:#fff;border-radius:6px;padding:16px;display:flex;align-items:flex-end;font-weight:700;line-height:1.3}
-.ph div:first-child{grid-row:span 2}.ph div:nth-child(2),.ph div:nth-child(5){background:var(--gold);color:#2c0a1c}
-@media(max-width:700px){#hall .g{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px}.ph{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:none;grid-auto-rows:140px}.ph div:first-child{grid-row:auto;grid-column:1/-1}}
+.pic{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,60px);margin-top:26px;align-items:start}
+figure{margin:0}figure img{display:block;width:100%;height:auto;aspect-ratio:7/6;object-fit:cover;object-position:50% 37%;border-radius:8px}figcaption{margin-top:8px;color:var(--soft);font-size:15px}
+#hall .pic .g{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px;margin:0}
+@media(max-width:760px){.pic{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band" id="hall"><div class="in">
 <h2>What you get at the venue</h2>
+<div class="pic">
+<figure><img src="rkj1.jpeg" width="720" height="1280" alt="RK Galaxy hall with a carpeted stage, podium, projector screen, covered chairs, AC units and gold ceiling lights"><figcaption>Our hall set up for a conference</figcaption></figure>
 <ul class="g">
 <li><b>Generator backup</b><span>for power cuts</span></li>
 <li><b>Lift</b><span>for elderly guests and children</span></li>
@@ -166,6 +168,7 @@ input[type=range]{padding:0;border:0;background:none;accent-color:#d11a69}
 <li><b>Decoration support</b><span>and help planning the event</span></li>
 <li><b>Open rooftop area</b><span>in addition to the hall</span></li>
 </ul>
+</div>
 </div></section>
 
 <style>
@@ -205,7 +208,7 @@ footer b{font:400 24px "Yatra One",Mukta,serif;display:block}
 <footer><div class="in"><div><b>RK Galaxy</b>Banquet and conference hall, Muzaffarpur, since 2016</div><div>New Food Garden, our restaurant in the same building,<br>also offers food delivery.</div></div></footer>
 <div class="bar"><a class="btn" href="tel:+917276940051">Call now</a><a class="btn alt" href="https://wa.me/917276940051">WhatsApp</a></div>
 
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"EventVenue","name":"RK Galaxy Banquet & Conference Hall","telephone":"+917276940051","maximumAttendeeCapacity":150,"foundingDate":"2016-02-05","address":{"@type":"PostalAddress","streetAddress":"SB Complex, Rajendrapuri, Kalambagh Road","addressLocality":"Muzaffarpur","addressRegion":"Bihar","postalCode":"842001","addressCountry":"IN"},"openingHours":"Mo-Su 09:00-23:30"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"EventVenue","name":"RK Galaxy Banquet & Conference Hall","telephone":"+917276940051","maximumAttendeeCapacity":150,"foundingDate":"2016-02-05","address":{"@type":"PostalAddress","streetAddress":"SB Complex, Rajendrapuri, Kalambagh Road","addressLocality":"Muzaffarpur","addressRegion":"Bihar","postalCode":"842001","addressCountry":"IN"},"image":"https://rvarun0051.github.io/rk-galaxy/rkj1.jpeg","openingHours":"Mo-Su 09:00-23:30"}</script>
 <script>
 {
 const $=i=>document.getElementById(i),inr=n=>'₹'+n.toLocaleString('en-IN');
